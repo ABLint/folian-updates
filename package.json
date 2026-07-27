@@ -1,0 +1,11 @@
+{
+  "name": "folian-update-feed",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "lint": "node scripts/validate-feed.cjs",
+    "test": "node scripts/validate-feed.cjs",
+    "typecheck": "node scripts/validate-feed.cjs",
+    "validate": "node scripts/validate-feed.cjs"
+  }
+}
